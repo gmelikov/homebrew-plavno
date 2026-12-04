@@ -1,20 +1,20 @@
 class Plavno < Formula
   desc "Terminal music player with service waves and library shuffle"
   homepage "https://github.com/gmelikov/plavno"
-  version "0.4.4"
+  version "0.4.5"
   license "Apache-2.0"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/gmelikov/plavno/releases/download/v0.4.4/plavno-0.4.4-macos-aarch64.tar.gz"
-      sha256 "1f8e57e50fb90710e039945b3fa86d7297b833b7c259ff36feb2bda75772029c"
+      url "https://github.com/gmelikov/plavno/releases/download/v0.4.5/plavno-0.4.5-macos-aarch64.tar.gz"
+      sha256 "988260ca020be91a0fe7ea91b02ce300636c28530b6202a63f84d2a772226fac"
     end
 
     on_intel do
-      url "https://github.com/gmelikov/plavno/releases/download/v0.4.4/plavno-0.4.4-macos-x86_64.tar.gz"
-      sha256 "f1df152df70c406d59d7ed27762d30ce6fbc4d749c19145ae3896380f4a0589b"
+      url "https://github.com/gmelikov/plavno/releases/download/v0.4.5/plavno-0.4.5-macos-x86_64.tar.gz"
+      sha256 "2ece51602cd8e0b8db7ef4a83ced99c3bb7409d44606df5f0ee4e89d4b08d0af"
     end
   end
 
